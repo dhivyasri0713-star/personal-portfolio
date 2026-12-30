@@ -1,2 +1,2 @@
 # personal-portfolio
-My Persona; Portfolio Website using HTML and CSS
+My Personal Portfolio Website using HTML and CSS
